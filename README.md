@@ -57,7 +57,7 @@
 
 > 📦 364.2 kB Used in GitHub's Storage 
  > 
-> 🏆 1,323 Contributions in the Year 2026
+> 🏆 1,336 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -68,21 +68,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                4254 commits        █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-🌆 Daytime                5212 commits        ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
-🌃 Evening                9383 commits        ██████████░░░░░░░░░░░░░░░   41.94 % 
-🌙 Night                  3523 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+🌞 Morning                4206 commits        █████░░░░░░░░░░░░░░░░░░░░   18.96 % 
+🌆 Daytime                5171 commits        ██████░░░░░░░░░░░░░░░░░░░   23.31 % 
+🌃 Evening                9311 commits        ██████████░░░░░░░░░░░░░░░   41.98 % 
+🌙 Night                  3494 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   3654 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.33 % 
-Tuesday                  1871 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
-Wednesday                2189 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
-Thursday                 1393 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.23 % 
-Friday                   1319 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
-Saturday                 6734 commits        ████████░░░░░░░░░░░░░░░░░   30.10 % 
-Sunday                   5212 commits        ██████░░░░░░░░░░░░░░░░░░░   23.30 % 
+Monday                   3661 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.50 % 
+Tuesday                  1872 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
+Wednesday                2170 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
+Thursday                 1387 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Friday                   1311 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
+Saturday                 6628 commits        ███████░░░░░░░░░░░░░░░░░░   29.88 % 
+Sunday                   5153 commits        ██████░░░░░░░░░░░░░░░░░░░   23.23 % 
 ```
 
 
@@ -92,59 +92,58 @@ Sunday                   5212 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Swift                    3 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.28 % 
-Markdown                 1 hr 41 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
-TypeScript               1 hr 19 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.46 % 
-Other                    1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-JSON                     30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
+Swift                    2 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   33.83 % 
+TypeScript               1 hr 19 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+Markdown                 1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
+Other                    54 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.05 % 
+JSON                     30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
 
 🔥 Editors: 
-Claude Code              6 hrs 9 mins        ████████████████░░░░░░░░░   62.72 % 
-IntelliJ IDEA            3 hrs 39 mins       █████████░░░░░░░░░░░░░░░░   37.28 % 
+Claude Code              4 hrs 51 mins       ███████████████░░░░░░░░░░   58.63 % 
+IntelliJ IDEA            3 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   41.37 % 
 
 💻 Operating System: 
-Mac                      9 hrs 48 mins       █████████████████████████   100.00 % 
+Mac                      8 hrs 16 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 28 mins (86.36%)
+⏱ AI Coding Time: 6 hrs 56 mins (83.83%)
 
-✍️ 5,186 lines written by AI, 1 lines written by hand (99.98% AI-written)
+✍️ 3,029 lines written by AI, 1 lines written by hand (99.97% AI-written)
 
-🔤 3,569,620 Input Tokens, 679,166 Output Tokens
+🔤 2,922,400 Input Tokens, 461,841 Output Tokens
 
-💵 $56.42 Estimated AI Cost This Week
+💵 $39.85 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 81 AI Prompts
+🧠 27 AI Sessions, 62 AI Prompts
 
-Opus                     6,352 lines         █████████████████████████   98.36 % 
-Haiku                    105 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.63 % 
-Intellijidea             1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Opus                     3,174 lines         ████████████████████████░   96.80 % 
+Haiku                    105 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📄 Detailed Prompter — average 1,264 characters per prompt
+🤖 AI-Driven — 99.97% of written lines came from AI
+📄 Detailed Prompter — average 841 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.02% of changed lines were hand-edited
+🚀 High AI Trust — 0.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Dart** 
 
 ```text
-Dart                     40 repos            █████████░░░░░░░░░░░░░░░░   34.19 % 
-Rust                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
-Blade                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Dart                     40 repos            ████████░░░░░░░░░░░░░░░░░   33.90 % 
+Svelte                   5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Rust                     5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Blade                    3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.54 % 
 C++                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
-MDX                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
 ```
 
 
 
 
- Last Updated on 06/12/2026 00:35:11 UTC
+ Last Updated on 07/12/2026 00:38:40 UTC
 <!--END_SECTION:waka-->
 
 
