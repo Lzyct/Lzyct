@@ -55,7 +55,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 364.1 kB Used in GitHub's Storage 
+> 📦 364.2 kB Used in GitHub's Storage 
  > 
 > 🏆 1,693 Contributions in the Year 2026
  > 
@@ -92,40 +92,39 @@ Sunday                   8977 commits        ██████░░░░░�
 🕑︎ Time Zone: Asia/Makassar
 
 💬 Programming Languages: 
-Other                    1 hr 31 mins        ██████████░░░░░░░░░░░░░░░   38.02 % 
-YAML                     1 hr                ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
-Markdown                 38 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.03 % 
-Text                     25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-Bash                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+Other                    2 hrs 29 mins       ██████████████░░░░░░░░░░░   57.82 % 
+YAML                     1 hr                ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
+Markdown                 27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
+Text                     19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+Bash                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 🔥 Editors: 
-IntelliJ IDEA            2 hrs 4 mins        █████████████░░░░░░░░░░░░   51.98 % 
-Claude Code              1 hr 55 mins        ████████████░░░░░░░░░░░░░   48.02 % 
+Claude Code              2 hrs 40 mins       ████████████████░░░░░░░░░   62.12 % 
+IntelliJ IDEA            1 hr 37 mins        █████████░░░░░░░░░░░░░░░░   37.88 % 
 
 💻 Operating System: 
-Mac                      3 hrs 59 mins       █████████████████████████   100.00 % 
+Mac                      4 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 55 mins (98.29%)
+⏱ AI Coding Time: 4 hrs 14 mins (98.41%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 797,684 Input Tokens, 91,778 Output Tokens
+🔤 1,769,778 Input Tokens, 193,918 Output Tokens
 
-💵 $9.94 Estimated AI Cost This Week
+💵 $19.54 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 34 AI Prompts
+🧠 14 AI Sessions, 41 AI Prompts
 
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Intellijidea             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 792 characters per prompt
+📄 Detailed Prompter — average 1,143 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
@@ -143,7 +142,7 @@ Blade                    1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 22:47:20 UTC
+ Last Updated on 29/12/2026 02:15:51 UTC
 <!--END_SECTION:waka-->
 
 
